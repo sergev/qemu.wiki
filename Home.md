@@ -1,4 +1,4 @@
-# How to build
+## How to build
 
 ```
 $ sudo apt-get install libpixman-1-dev libfdt-dev
@@ -9,7 +9,7 @@ $ make
 $ make install
 ```
 
-# Supported machines
+## Supported machines
 ```
 $ qemu-system-mipsel -machine help
 Supported machines are:
@@ -19,4 +19,20 @@ mips                 mips r4k platform
 mipssim              MIPS MIPSsim platform
 none                 empty machine
 pica61               Acer Pica 61
+```
+
+## Supported CPUs
+```
+$ qemu-system-mipsel -cpu help
+MIPS '4Kc'
+MIPS '4Km'
+MIPS '4KEcR1'
+MIPS '4KEmR1'
+MIPS '4KEc'
+MIPS '4KEm'
+MIPS '24Kc'
+MIPS '24Kf'
+MIPS '34Kf'
+MIPS '74Kf'
+MIPS 'mips32r5-generic'
 ```
