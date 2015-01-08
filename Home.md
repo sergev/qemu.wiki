@@ -2,7 +2,7 @@
 
 ```
 $ sudo apt-get install libpixman-1-dev libfdt-dev
-$ git clone https://github.com/prplfoundation/qemu.git
+$ git clone https://github.com/sergev/qemu.git
 $ cd qemu
 $ ./configure --prefix=/usr/local/qemu-mips --target-list=mipsel-softmmu
 $ make
@@ -35,4 +35,10 @@ MIPS '24Kf'
 MIPS '34Kf'
 MIPS '74Kf'
 MIPS 'mips32r5-generic'
+```
+
+## Running pic32 simulation
+(TODO)
+```
+qemu-system-mipsel -cpu 4KEc -M pic32 -nographic
 ```
