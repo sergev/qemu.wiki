@@ -34,6 +34,8 @@ You can get the binary files, mentioned below, using these links:
 - [vmunix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/vmunix.hex) - kernel of LiteBSD operating system for WiFire board
 - [litebsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/litebsd.zip) - filesystem image for LiteBSD (download and unzip)
 
+To enable instruction tracing, add options "`-d instr -D output.trace`". 
+
 ### Hello World
 Run 'Hello World' application on Max32 board:
 ```
