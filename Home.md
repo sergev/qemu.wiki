@@ -19,24 +19,13 @@ pic32mz-explorer16  | PIC32MZ on Microchip Explorer-16 board
 pic32mz-meb2        | PIC32MZ on Microchip MEB-II board
 pic32mz-wifire      | PIC32MZ on chipKIT WiFire board
 
-## Supported CPUs
-```
-$ qemu-system-mipsel -cpu help
-MIPS '4Kc'
-MIPS '4Km'
-MIPS '4KEcR1'
-MIPS '4KEmR1'
-MIPS '4KEc'
-MIPS '4KEm'
-MIPS '24Kc'
-MIPS '24Kf'
-MIPS '34Kf'
-MIPS '74Kf'
-MIPS 'mips32r5-generic'
-```
-
-## Running pic32 simulation
+## Running simple 'Hello World' application on Max32 board
 (TODO)
 ```
-qemu-system-mipsel -cpu 4KEc -M pic32 -nographic
+/usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mx7-max32 \
+    -nographic \
+    -monitor none \
+    -serial stdio \
+    -bios boot-max32.hex \
+    -kernel hello.hex
 ```
