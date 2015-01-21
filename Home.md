@@ -30,10 +30,10 @@ You can get the binary files, mentioned below, using these links:
 - [boot-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-max32.hex) - bootloader image for chipKIT Max32 board
 - [hello-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/hello-max32.hex) - simple application example for Max32 board (sources)
 - [unix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/unix.hex) - kernel of RetroBSD operating system for Max32 board
-- [retrobsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/retrobsd.img) - filesystem image for RetroBSD (download and unzip)
+- [retrobsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/retrobsd.zip) - filesystem image for RetroBSD (download and unzip)
 - [boot-wifire.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-wifire.hex) - bootloader image for chipKIT WiFire board
 - [vmunix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/vmunix.hex) - kernel of LiteBSD operating system for WiFire board
-- [litebsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/litebsd.img) - filesystem image for LiteBSD (download and unzip)
+- [litebsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/litebsd.zip) - filesystem image for LiteBSD (download and unzip)
 
 Run 'Hello World' application on Max32 board:
 ```
