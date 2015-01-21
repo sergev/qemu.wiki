@@ -17,5 +17,7 @@ Load file: '/local/BSD/pic32sim/demo/retrobsd/boot-max32.hex', 6720 bytes
 Load file: 'hello-max32.hex', 4576 bytes
 
 Hello, World!
-Application terminated with PASS code.
+..........
+Hello, World!
+......
 ```
