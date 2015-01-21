@@ -19,7 +19,7 @@ pic32mz-explorer16  | PIC32MZ on Microchip Explorer-16 board
 pic32mz-meb2        | PIC32MZ on Microchip MEB-II board
 pic32mz-wifire      | PIC32MZ on chipKIT WiFire board
 
-## Running simple 'Hello World' application on Max32 board
+## Run 'Hello World' application on Max32 board
 (TODO)
 ```
 /usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mx7-max32 \
