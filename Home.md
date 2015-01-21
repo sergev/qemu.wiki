@@ -34,6 +34,7 @@ You can get the binary files, mentioned below, using these links:
 - [vmunix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/vmunix.hex) - kernel of LiteBSD operating system for WiFire board
 - [litebsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/litebsd.zip) - filesystem image for LiteBSD (download and unzip)
 
+### Hello World
 Run 'Hello World' application on Max32 board:
 ```
 /usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mx7-max32 \
@@ -43,7 +44,9 @@ Run 'Hello World' application on Max32 board:
     -bios boot-max32.hex \
     -kernel hello-max32.hex
 ```
+See [result here](Max32 Hello World).
 
+### 2.11bsd for pic32mx7
 Run RetroBSD on Max32 board:
 ```
 /usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mx7-max32 \
@@ -55,6 +58,7 @@ Run RetroBSD on Max32 board:
     -sd retrobsd.img
 ```
 
+### 4.4bsd for pic32mz
 Run LiteBSD on WiFire board:
 ```
 /usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mz-wifire \
