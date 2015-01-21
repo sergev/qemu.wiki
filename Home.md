@@ -27,7 +27,7 @@ To select the processor and board, use "-machine" option. Different boards use d
 
 You can get the binary files, mentioned below, using these links:
 - [boot-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-max32.hex) - bootloader image for chipKIT Max32 board
-- (TODO) [hello-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/hello-max32.hex) - simple application example for Max32 board (sources)
+- [hello-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/hello-max32.hex) - simple application example for Max32 board ([sources](https://code.google.com/p/vak-opensource/source/browse/trunk/#trunk%2Fmicrocontrollers%2Fpic32-max32))
 - [unix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/unix.hex) - kernel of RetroBSD operating system for Max32 board
 - [retrobsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/retrobsd.zip) - filesystem image for RetroBSD (download and unzip)
 - [boot-wifire.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-wifire.hex) - bootloader image for chipKIT WiFire board
