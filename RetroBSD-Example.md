@@ -20,9 +20,9 @@ Result:
 Board: chipKIT Max32
 Processor: M4K
 RAM size: 128 kbytes
-Load file: '/local/BSD/pic32sim/demo/retrobsd/boot-max32.hex', 6720 bytes
-Load file: '/local/BSD/retrobsd-github/sys/pic32/max32/unix.hex', 143216 bytes
-Card0 image '/local/BSD/retrobsd-github/sdcard.img', 206849 kbytes
+Load file: 'boot-max32.hex', 6720 bytes
+Load file: 'unix.hex', 143216 bytes
+Card0 image 'sdcard.img', 206849 kbytes
 
 2.11 BSD Unix for PIC32, revision G190 build 1:
      Compiled 2015-01-20 by sergev@ubuntu-sergev:
