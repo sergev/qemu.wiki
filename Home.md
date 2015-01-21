@@ -24,11 +24,10 @@ pic32mz-wifire      | PIC32MZ on chipKIT WiFire board
 To select the processor and board, use "-machine" option. Different boards use different assignments for console UART port, and SPI port for SD card.
 
 ## Run PIC32 simulation
-(TODO)
 
 You can get the binary files, mentioned below, using these links:
 - [boot-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-max32.hex) - bootloader image for chipKIT Max32 board
-- [hello-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/hello-max32.hex) - simple application example for Max32 board (sources)
+- (TODO) [hello-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/hello-max32.hex) - simple application example for Max32 board (sources)
 - [unix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/unix.hex) - kernel of RetroBSD operating system for Max32 board
 - [retrobsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/retrobsd.zip) - filesystem image for RetroBSD (download and unzip)
 - [boot-wifire.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-wifire.hex) - bootloader image for chipKIT WiFire board
