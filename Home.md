@@ -28,7 +28,12 @@ To select the processor and board, use "-machine" option. Different boards use d
 
 You can get the binary files, mentioned below, using these links:
 - boot-max32.hex - bootloader image for chipKIT Max32 board
-- hello-max32.hex - simple application example for chipKIT Max32 board (sources)
+- hello-max32.hex - simple application example for Max32 board (sources)
+- unix.hex - kernel of RetroBSD operating system for Max32 board
+- retrobsd.img - filesystem image for RetroBSD (download and unzip)
+- boot-wifire.hex - bootloader image for chipKIT WiFire board
+- vmunix.hex - kernel of LiteBSD operating system for WiFire board
+- litebsd.img - filesystem image for LiteBSD (download and unzip)
 
 Run 'Hello World' application on Max32 board:
 ```
@@ -38,4 +43,29 @@ Run 'Hello World' application on Max32 board:
     -serial stdio \
     -bios boot-max32.hex \
     -kernel hello-max32.hex
+```
+
+Run RetroBSD on Max32 board:
+```
+/usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mx7-max32 \
+    -nographic \
+    -monitor none \
+    -serial stdio \
+    -bios boot-max32.hex \
+    -kernel unix.hex \
+    -sd retrobsd.img
+```
+
+Run LiteBSD on WiFire board:
+```
+/usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mz-wifire \
+    -nographic \
+    -monitor none \
+    -serial vc \
+    -serial vc \
+    -serial vc \
+    -serial stdio \
+    -bios boot-wifire.hex \
+    -kernel vmunix.hex \
+    -sd litebsd.img
 ```
