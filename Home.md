@@ -9,17 +9,15 @@ $ make
 $ make install
 ```
 
-## Supported machines
-```
-$ qemu-system-mipsel -machine help
-Supported machines are:
-magnum               MIPS Magnum
-malta                MIPS Malta Core LV (default)
-mips                 mips r4k platform
-mipssim              MIPS MIPSsim platform
-none                 empty machine
-pica61               Acer Pica 61
-```
+## Supported PIC32 microcontrollers and boards
+Machine selector    | Microcontroller and board
+--------------------|------------------------------------
+pic32mx7-explorer16 | PIC32MX7 on Microchip Explorer-16 board
+pic32mx7-max32      | PIC32MX7 on chipKIT Max32 board
+pic32mx7-maximite   | PIC32MX7 on Geoff's Maximite board
+pic32mz-explorer16  | PIC32MZ on Microchip Explorer-16 board
+pic32mz-meb2        | PIC32MZ on Microchip MEB-II board
+pic32mz-wifire      | PIC32MZ on chipKIT WiFire board
 
 ## Supported CPUs
 ```
