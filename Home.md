@@ -1,7 +1,7 @@
 ## How to build QEMU for MIPS
 On Ubuntu Linux, use these commands:
 ```
-$ sudo apt-get install libpixman-1-dev libfdt-dev
+$ sudo apt-get install libpixman-1-dev libfdt-dev zlib1g-dev
 $ git clone https://github.com/sergev/qemu.git
 $ cd qemu
 $ ./configure --prefix=/usr/local/qemu-mips --target-list=mipsel-softmmu
