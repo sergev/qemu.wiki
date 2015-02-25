@@ -88,8 +88,8 @@ sudo ifconfig tap0 20.2.2.2
     -nographic \
     -monitor none \
     -serial stdio \
-    -netdev tap,id=net,ifname=tap0,script=no,downscript=no \
-    -net nic,name=pic32-eth,netdev=net \
+    -net nic \
+    -net tap,ifname=tap0,script=no,downscript=no \
     -kernel vmunix.hex \
     -sd litebsd.img
 ```
