@@ -78,3 +78,18 @@ Run LiteBSD on WiFire board:
     -sd litebsd.img
 ```
 See [result here](LiteBSD Example).
+
+### Network
+Run LiteBSD on MEB-II board with Ethernet enabled:
+```
+sudo tunctl -t tap0
+sudo ifconfig tap0 20.2.2.2
+/usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mz-meb2 \
+    -nographic \
+    -monitor none \
+    -serial stdio \
+    -netdev tap,id=net,ifname=tap0,script=no,downscript=no \
+    -net nic,name=pic32-eth,netdev=net"
+    -kernel vmunix.hex \
+    -sd litebsd.img
+```
