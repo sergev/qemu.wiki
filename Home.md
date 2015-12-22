@@ -82,7 +82,7 @@ See [result here](LiteBSD Example).
 ### Network
 Run LiteBSD on MEB-II board with Ethernet enabled:
 ```
-sudo tunctl -t tap0
+sudo tunctl -t tap0 -u $USER
 sudo ifconfig tap0 20.2.2.2
 /usr/local/qemu-mips/bin/qemu-system-mipsel -machine pic32mz-meb2 \
     -nographic \
