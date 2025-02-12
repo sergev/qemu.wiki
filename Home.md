@@ -26,6 +26,8 @@ To select the processor and board, use "-machine" option. Different boards use d
 ## Run PIC32 simulation
 
 You can get the binary files, mentioned below, using these links:
+
+[binaries](binaries) directory:
 - [boot-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-max32.hex) - bootloader image for chipKIT Max32 board
 - [hello-max32.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/hello-max32.hex) - simple application example for Max32 board ([sources](https://code.google.com/p/vak-opensource/source/browse/trunk/#trunk%2Fmicrocontrollers%2Fpic32-max32))
 - [unix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/unix.hex) - kernel of RetroBSD operating system for Max32 board
