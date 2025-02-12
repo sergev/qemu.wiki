@@ -32,7 +32,7 @@ You can get the binary files, mentioned below, using these links:
 - [retrobsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/retrobsd.zip) - filesystem image for RetroBSD (download and unzip)
 - [boot-wifire.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/boot-wifire.hex) - bootloader image for chipKIT WiFire board
 - [vmunix.hex](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/vmunix.hex) - kernel of LiteBSD operating system for WiFire board
-- [vmunix-meb2.hex](https://github.com/sergev/qemu/files/10254585/vmunix-meb2.zip) - kernel of LiteBSD operating system for MEB-II board. Extract the .zip file. ([See here.](https://github.com/sergev/qemu/issues/15#issuecomment-1356870868))
+- [vmunix-meb2.hex](https://github.com/sergev/qemu/files/10254585/vmunix-meb2.zip) - kernel of LiteBSD operating system for MEB-II board. Extract the .zip file. (See [here](https://github.com/sergev/qemu/issues/15#issuecomment-1356870868) and [here](https://github.com/sergev/qemu/issues/19#issuecomment-2641852522).)
 - [litebsd.img](https://raw.githubusercontent.com/wiki/sergev/qemu/binaries/litebsd.zip) - filesystem image for LiteBSD (download and unzip)
 
 To enable instruction tracing, add options "`-d instr -D output.trace`". 
@@ -94,3 +94,5 @@ sudo ifconfig tap0 20.2.2.2
     -kernel vmunix-meb2.hex \
     -sd litebsd.img
 ```
+
+[Example run and output](https://github.com/sergev/qemu/issues/19#issuecomment-2641852522)
