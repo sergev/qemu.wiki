@@ -1,4 +1,4 @@
-## How to build QEMU for MIPS
+## How to build QEMU for MIPS 
 On Ubuntu Linux, use these commands:
 ```
 $ sudo apt-get install libpixman-1-dev libfdt-dev zlib1g-dev libglib2.0-dev libsdl-dev
